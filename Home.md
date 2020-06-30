@@ -5,3 +5,4 @@
 ## Support
 [Discord Server](https://discord.gg/TDC4F3Y)
 [Documentation](https://github.com/InternetRamen/hypixel.js/wiki/)
+COMING SOON
